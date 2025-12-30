@@ -1,0 +1,15 @@
+D:\WebAppCleanArch\src\WebAppCleanArch.Application\bin\Debug\net8.0\WebAppCleanArch.Application.deps.json
+D:\WebAppCleanArch\src\WebAppCleanArch.Application\bin\Debug\net8.0\WebAppCleanArch.Application.dll
+D:\WebAppCleanArch\src\WebAppCleanArch.Application\bin\Debug\net8.0\WebAppCleanArch.Application.pdb
+D:\WebAppCleanArch\src\WebAppCleanArch.Application\bin\Debug\net8.0\WebAppCleanArch.Domain.dll
+D:\WebAppCleanArch\src\WebAppCleanArch.Application\bin\Debug\net8.0\WebAppCleanArch.Domain.pdb
+D:\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\WebAppCleanArch.Application.csproj.AssemblyReference.cache
+D:\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\WebAppCleanArch.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\WebAppCleanArch.Application.AssemblyInfoInputs.cache
+D:\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\WebAppCleanArch.Application.AssemblyInfo.cs
+D:\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\WebAppCleanArch.Application.csproj.CoreCompileInputs.cache
+D:\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\WebAppCl.E2255FAE.Up2Date
+D:\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\WebAppCleanArch.Application.dll
+D:\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\refint\WebAppCleanArch.Application.dll
+D:\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\WebAppCleanArch.Application.pdb
+D:\WebAppCleanArch\src\WebAppCleanArch.Application\obj\Debug\net8.0\ref\WebAppCleanArch.Application.dll
