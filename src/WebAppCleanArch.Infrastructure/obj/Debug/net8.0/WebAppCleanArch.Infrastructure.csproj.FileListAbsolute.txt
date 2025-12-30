@@ -15,3 +15,4 @@ D:\WebAppCleanArch\src\WebAppCleanArch.Infrastructure\obj\Debug\net8.0\WebAppCle
 D:\WebAppCleanArch\src\WebAppCleanArch.Infrastructure\obj\Debug\net8.0\refint\WebAppCleanArch.Infrastructure.dll
 D:\WebAppCleanArch\src\WebAppCleanArch.Infrastructure\obj\Debug\net8.0\WebAppCleanArch.Infrastructure.pdb
 D:\WebAppCleanArch\src\WebAppCleanArch.Infrastructure\obj\Debug\net8.0\ref\WebAppCleanArch.Infrastructure.dll
+D:\WebAppCleanArch\src\WebAppCleanArch.Infrastructure\obj\Debug\net8.0\WebAppCleanArch.Infrastructure.sourcelink.json

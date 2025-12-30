@@ -9,3 +9,4 @@ D:\WebAppCleanArch\src\WebAppCleanArch.Domain\obj\Debug\net8.0\WebAppCleanArch.D
 D:\WebAppCleanArch\src\WebAppCleanArch.Domain\obj\Debug\net8.0\refint\WebAppCleanArch.Domain.dll
 D:\WebAppCleanArch\src\WebAppCleanArch.Domain\obj\Debug\net8.0\WebAppCleanArch.Domain.pdb
 D:\WebAppCleanArch\src\WebAppCleanArch.Domain\obj\Debug\net8.0\ref\WebAppCleanArch.Domain.dll
+D:\WebAppCleanArch\src\WebAppCleanArch.Domain\obj\Debug\net8.0\WebAppCleanArch.Domain.sourcelink.json
